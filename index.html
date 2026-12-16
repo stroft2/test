@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#f7c876" />
+    <title>Giza — Dune Run</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div class="sun-wash" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Dune Run home"><span class="brand-mark">✳</span><span>DUNE<span class="brand-light">RUN</span></span></a>
+      <div class="course-tag"><span class="live-dot"></span> GIZA PLATEAU <span class="tag-divider">/</span> RUN 01</div>
+      <button class="icon-button" id="reset" aria-label="Reset run" title="Reset run"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0-14.9-3L3 11m0-6v6h6M4 13a8.1 8.1 0 0 0 14.9 3L21 13m0 6v-6h-6"/></svg></button>
+    </header>
+    <main class="hud">
+      <section class="mission">
+        <div class="eyebrow"><span>01</span> &nbsp; THE DESCENT</div>
+        <h1>Ride the<br><em>golden line.</em></h1>
+        <p>Thread every gate. Find the oasis.</p>
+      </section>
+      <section class="stats" aria-label="Run status">
+        <div class="stat-card timer-card"><span class="stat-label">TIME LEFT</span><div class="stat-value" id="timer">01:15<span class="seconds-unit">.0</span></div><div class="timer-track"><span id="timer-fill"></span></div></div>
+        <div class="stat-card gate-card"><span class="stat-label">GATES</span><div class="gate-value"><span id="gate-count">00</span><span class="gate-slash">/</span><span class="gate-total">10</span></div><div class="gate-dots" id="gate-dots" aria-hidden="true"></div></div>
+      </section>
+      <div class="bottom-ui">
+        <div class="objective"><span class="objective-icon">↗</span><span><b>THE OASIS</b><small>Collect all 10 gates to finish</small></span></div>
+        <div class="controls"><span class="controls-label">STEER</span><span class="key">A</span><span class="key">D</span><span class="key wide">←</span><span class="key wide">→</span><span class="control-word">or drag</span></div>
+      </div>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="mobile-controls" aria-label="Touch steering"><button id="left-touch" aria-label="Steer left">‹</button><button id="right-touch" aria-label="Steer right">›</button></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
